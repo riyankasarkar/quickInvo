@@ -36,3 +36,24 @@
     transform: rotate(360deg);
   }
 }
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+
+  .invoice-box, .invoice-box * {
+    visibility: visible;
+  }
+
+  .invoice-box {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+  }
+
+  .print-btn {
+    display: none;
+  }
+}
