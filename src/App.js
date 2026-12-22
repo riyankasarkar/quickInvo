@@ -1,6 +1,7 @@
 import { createBrowserRouter, RouterProvider } from 'react-router-dom';
 import './App.css';
 import Login from './Component/login/Login';
+import ForgotPassword from './Component/login/ForgotPassword';
 import  Register  from './Component/register/Register';
 import { Dashboard } from './Component/dashboard/Dashboard';
 import  Home  from './Component/dashboard/Home';
@@ -16,6 +17,7 @@ function App() {
   const myrouter = createBrowserRouter ([
     {path:'/',Component:Login},
     {path:'login',Component:Login},
+    {path:'forgot-password',Component:ForgotPassword},
     {path:'register',Component:Register},
     
     {path:'dashboard',Component:Dashboard,children:[

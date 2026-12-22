@@ -78,6 +78,10 @@ function Login() {
             />
             {errors.password && <p className="error-text">{errors.password}</p>}
 
+            <Link to={'/forgot-password'} className='forgot-password-link'>
+              Forgot Password?
+            </Link>
+
             <input className='login-input' type='submit' value="Login" />
             {errors.submit && <p className="error-text">{errors.submit}</p>}
           </form>
